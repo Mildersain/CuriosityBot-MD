@@ -156,6 +156,18 @@ para usuarios del heroku
 ### EDITOR Y PROPIETARIO DEL BOT
 <a href="https://github.com/AzamiJs"><img src="https://github.com/AzamiJs.png" width="250" height="250" alt="Azami19"/></a>
 
+---
+
+## 🧠 Nota rápida sobre asistentes IA
+
+Si tu IA **ya está funcionando**, excelente ✅. Esta guía se mantiene breve para no interferir con la documentación principal del bot.
+
+### Recomendación mínima
+
+- Mantén un prompt de rol claro (identidad + tono).
+- Define formato de salida (listas y negritas para tareas).
+- Añade una frase de cierre proactiva para continuar el flujo de trabajo.
+
 - #### COLABORADORES 
 <a href="https://github.com/AzamiJs/CuriosityBot-MD/graphs/contributors">
 <img src="https://contrib.rocks/image?repo=AzamiJs/CuriosityBot-MD"
